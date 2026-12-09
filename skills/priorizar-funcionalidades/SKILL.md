@@ -68,7 +68,17 @@ Aplica ICE (o RICE / Opportunity Score) a **todas** las ideas por igual y calcul
 
 Para cada una de las 5 principales: **ranking (1-5)**, **justificación breve**, **trade-offs** considerados y —clave— **qué se despriorizó y por qué**. Preséntalo en tabla si ayuda.
 
-### Paso 5: Revisa el sesgo
+### Paso 5: Comunica cada despriorizado
+
+Detrás de cada idea que se queda fuera hay alguien que la pidió. Si el "no" se improvisa, sale como capricho o como una retahíla de excusas que reabre la priorización entera. Prepara un mensaje por despriorizado con este guion de 3 partes:
+
+1. **Reencuadra al problema de fondo.** No discutas la funcionalidad: vuelve al problema que quería resolver quien la pidió. Así la conversación pasa de "tu idea contra la mía" a "cómo resolvemos tu problema".
+2. **Enseña la alternativa.** Qué sí se hace y cómo ataca ese mismo problema. Si la idea tenía mucho riesgo, la alternativa es un experimento antes de construir (ver `validar-idea-antes-de-construir`).
+3. **Deja la puerta abierta.** Qué tendría que pasar para que la idea vuelva a entrar (un dato, una señal, un cambio de estrategia) y cuándo se revisa. Un "no por ahora" con condiciones concretas es un "no" que se puede aceptar.
+
+Apóyate en la métrica del Paso 1 y en la puntuación del Paso 3: el motivo del "no" es el criterio, no tu opinión.
+
+### Paso 6: Revisa el sesgo
 
 Antes de cerrar: ¿estás priorizando lo importante o lo fácil? ¿lo estratégico o lo ruidoso? ¿hay alguna idea alta en impacto pero con riesgo tan alto que primero pide un experimento, no un desarrollo?
 
@@ -91,6 +101,31 @@ Antes de cerrar: ¿estás priorizando lo importante o lo fácil? ¿lo estratégi
 
 ## Despriorizado (y por qué)
 - **[Idea]** — [motivo: bajo impacto / alto riesgo → experimento primero / fuera de estrategia].
+
+## Mensaje al stakeholder (uno por despriorizado)
+**Para**: [quién lo pidió]  ·  **Sobre**: [idea despriorizada]
+1. **Reencuadre**: [el problema de fondo que querías resolver es...]
+2. **Alternativa**: [lo que sí hacemos y cómo ataca ese problema]
+3. **Puerta abierta**: [qué tendría que pasar para que vuelva a entrar] · [cuándo lo revisamos]
+```
+
+Ejemplo de mensaje (academia online, idea "Rediseño visual del campus"):
+
+```markdown
+**Para**: Laura, directora de marketing  ·  **Sobre**: Rediseño visual del campus
+
+Laura, sé que el rediseño lo pediste porque el campus da una imagen anticuada
+y eso pesa cuando un alumno nuevo entra por primera vez y decide si sigue o no.
+
+Este trimestre el objetivo es subir el % de alumnos que terminan, y el mayor
+abandono está en la primera semana. Por eso vamos primero con la ruta
+"empieza por aquí" en el onboarding: ataca justo esa primera impresión, pero
+por el lado de qué hace el alumno, no de cómo se ve. Te enseño el prototipo
+el jueves y me encantaría que lo revisaras con ojos de marketing.
+
+El rediseño no se descarta. Si después del onboarding los datos dicen que
+quien abandona lo hace por la imagen (lo vamos a preguntar en la encuesta de
+salida), vuelve a la mesa. Lo revisamos contigo en la planificación del Q4.
 ```
 
 ---
@@ -132,6 +167,7 @@ Antes de cerrar: ¿estás priorizando lo importante o lo fácil? ¿lo estratégi
 - **La cifra que aparenta:** pones ICE de 8·9·7 sacados del aire. Un número inventado es más peligroso que una corazonada honesta, porque parece objetivo. Traza de dónde sale cada puntuación.
 - **Enamorarse de la solución:** priorizas tu feature favorita en vez del problema del cliente. Vuelve al _Opportunity Score_: ¿dónde hay importancia alta y satisfacción baja?
 - **La priorización sin "no":** todo acaba en el Top. Si no hay lista de despriorizados, no has priorizado, has ordenado.
+- **Decir que no sin dar motivo:** comunicas el "no" y ya, o te escudas en "no hay capacidad". El stakeholder lo vive como un capricho, vuelve a pedirlo por otra vía y la priorización pierde credibilidad. Cada "no" lleva su porqué (la métrica y la puntuación), una alternativa y las condiciones para reconsiderarlo.
 - **Mezclar marcos:** puntúas unas ideas con ICE y otras con RICE. Ya no son comparables. Un marco para todo el backlog.
 - **Ignorar el riesgo:** metes en desarrollo una idea de impacto alto pero llena de incógnitas. Eso no es una prioridad de build, es una prioridad de **experimento**.
 
