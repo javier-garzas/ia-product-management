@@ -5,11 +5,11 @@
 [![Comunidad en WhatsApp gratis](https://img.shields.io/badge/Comunidad-WhatsApp%20gratis-25D366.svg)](https://api.whatsapp.com/send/?phone=34684724916&text=Hola%2C+quiero+unirme+a+la+comunidad&type=phone_number&app_absent=0)
 [![Newsletter](https://img.shields.io/badge/Newsletter-javiergarzas.com-1a73e8.svg)](https://www.javiergarzas.com)
 [![233 Academy](https://img.shields.io/badge/Formaci%C3%B3n-233%20Academy-ff6a00.svg)](https://233academy.com)
-[![Skills](https://img.shields.io/badge/Skills-15-2ea44f.svg)](#skills-disponibles)
+[![Skills](https://img.shields.io/badge/Skills-16-2ea44f.svg)](#skills-disponibles)
 [![Método E2AD](https://img.shields.io/badge/M%C3%A9todo-E2AD-blueviolet.svg)](skills/cuando-usar-ia-metodo-e2ad/)
 [![Licencia: CC BY 4.0](https://img.shields.io/badge/Licencia-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 
-Colección de **15 skills para agentes de IA** (Claude, y compatibles) creadas por **[Javier Garzás](https://www.javiergarzas.com/) — 233 Academy** y compartidas de forma abierta con la comunidad.
+Colección de **16 skills para agentes de IA** (Claude, y compatibles) creadas por **[Javier Garzás](https://www.javiergarzas.com/) — 233 Academy** y compartidas de forma abierta con la comunidad.
 
 Cada skill encapsula una forma de trabajar probada y con criterio profesional, para que el agente no te devuelva un resultado genérico, sino uno que sigue un método real. Juntas forman **un método de producto de punta a punta: del riesgo a la spec.**
 
@@ -95,10 +95,11 @@ Una skill es una carpeta con un fichero `SKILL.md`: instrucciones que le enseña
 | [`division-de-historias-usuario`](skills/division-de-historias-usuario/) | Divide una **historia o épica demasiado grande** en historias más pequeñas, verticales y entregables de forma independiente, con los 8 patrones de división probados (flujo, reglas, datos, criterios de aceptación, esfuerzo, dependencias, DevOps y actos de descubrimiento). Para bajar el tamaño de lote, reducir riesgo y mantener el flujo. |
 | [`crear-historias-de-usuario`](skills/crear-historias-de-usuario/) | Aterriza **una única historia de usuario** hasta dejarla lista para que un equipo la coja en un sprint: story statement, criterios de aceptación en Gherkin (happy path + errores), Definition of Ready, Definition of Done, scope, dependencias y validación INVEST. |
 | [`crear-spec-sdd`](skills/crear-spec-sdd/) | Convierte una idea de feature en un `spec.md` completo listo para **SDD (Spec-Driven Development)**, siguiendo el estándar de GitHub Spec Kit: historias priorizadas con criterios de aceptación en Gherkin, requisitos funcionales, entidades, criterios de éxito medibles y suposiciones. |
+| [`que-hemos-entregado`](skills/que-hemos-entregado/) | Lee el **repo de un periodo** (pull requests mergeados, commits en `main`, issues cerrados y versiones) y separa lo que está **en curso**, **en `main`** y **publicado**, con la **prueba** de cada punto (pull request, commit o versión). Entrega **release notes para clientes**, un **resumen para dirección** y la respuesta a **«¿esto ya está publicado?»**. Solo lee: nunca toca el repo. Contra confundir «hecho» con «lo tiene el cliente». |
 | [`diseno-organizacional-agil`](skills/diseno-organizacional-agil/) 🧩 | *(Complementaria — nivel organización.)* Diseña y diagnostica tus **equipos** con **unFix + Team Topologies**: clasifica cada equipo (Value Stream, Platform, Facilitation o Capability Crew) con un workflow de preguntas y lo dibuja en Mermaid con colores, y resuelve problemas de equipos (manzana podrida, estancamiento, aislamiento, equipo demasiado grande) con Dynamic Reteaming. |
 | [`management-3-0-y-equipos-agiles`](skills/management-3-0-y-equipos-agiles/) 🧩 | *(Complementaria — liderazgo.)* Asesor de **Management 3.0 y equipos ágiles** con el criterio de Javier Garzás: motivación intrínseca, delegación, empoderamiento y cultura, con prácticas concretas (Moving Motivators, Delegation Poker, Kudo Cards…) y citando las fuentes. |
 
-**15 skills** — y la lista irá creciendo.
+**16 skills** — y la lista irá creciendo.
 
 ---
 
@@ -119,7 +120,7 @@ Además de las skills (para agentes), el repo incluye **guías para leer y apren
 
 ### 🧩 Lo más cómodo: instálalo como plugin (Claude Code)
 
-Las 15 skills de una vez, y con actualizaciones cuando el repo mejore:
+Las 16 skills de una vez, y con actualizaciones cuando el repo mejore:
 
 ```
 /plugin marketplace add javier-garzas/ia-product-management
