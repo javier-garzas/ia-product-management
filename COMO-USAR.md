@@ -30,7 +30,7 @@ El repositorio es también un **plugin de Claude Code**. Dentro de Claude Code, 
 /plugin install ia-product-management@ia-product-management
 ```
 
-Se instalan las 15 skills a la vez. Ventajas frente a copiar carpetas:
+Se instalan las 16 skills a la vez. Ventajas frente a copiar carpetas:
 
 - **Una sola instalación**, sin clonar ni copiar nada.
 - **Actualizaciones:** cuando el repo mejora, lo recibes con `/plugin marketplace update ia-product-management`.
